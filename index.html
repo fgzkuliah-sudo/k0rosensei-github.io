@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  
+  
+<header>
+  <h1>Halo, ini biodata saya</h1>
+  <button id="tombolMode">Mode Gelap</button>
+  
+  <p id="jam"></p>
+</header>
+
+
+  <nav>
+    <ul>
+      <li><a href="#pribadi">Data Pribadi</a></li>
+      <li><a href="#alamat">Alamat</a></li>
+      <li><a href="#keluarga">Keluarga</a></li>
+      <li><a href="#pendidikan">Pendidikan</a></li>
+      <li><a href="#organisasi">Organisasi</a></li>
+      <li><a href="#prestasi">Prestasi</a></li>
+      <li><a href="#keahlian">Keahlian</a></li>
+      <li><a href="#pengalaman">Pengalaman</a></li>
+      <li><a href="#profil">Profil</a></li>
+      <li><a href="#hubungi">Kontak</a></li>
+    </ul>
+  </nav>
+
+
+  <main>
+    <section id="pribadi"> 
+      <h2>data pribadi</h2>
+      
+      
+      <img src="foto.jpg" alt="foto.jpg" width="200">
+      
+      <ul>
+    <li>nama lengkap: Muhammad Fahrir</li>
+   <li>jenis kelamin: laki-laki</li>
+   <li>Nama panggilan: Farel</li>
+<li>Tempat lahir: Mapurujaya</li>
+<li><form id="formUmur">
+  <label for="tanggal">Tanggal Lahir:</label>
+  <input type="date" id="tanggal" name="tanggal" value="2008-04-19" required>
+  <input type="submit" value="Hitung">
+</form>
+<p id="hasil"></p>
+
+<script>
+  function hitungUmur(tgl) {
+    const kini = new Date();
+    let tahun = kini.getFullYear() - tgl.getFullYear();
+    let bulan = kini.getMonth() - tgl.getMonth();
+    let hari = kini.getDate() - tgl.getDate();
+    
+    if (hari < 0) {
+      bulan = bulan - 1;
+      hari = hari + new Date(kini.getFullYear(), kini.getMonth(), 0).getDate();
+    }
+    if (bulan < 0) {
+      tahun = tahun - 1;
+      bulan = bulan + 12;
+    }
+    return tahun + " tahun, " + bulan + " bulan, " + hari + " hari";
+  }
+  
+  function tampilkanUmur() {
+    const nilai = document.getElementById("tanggal").value;
+    const bagian = nilai.split("-");
+    const tgl = new Date(bagian[0], bagian[1] - 1, bagian[2]);
+    
+    if (tgl > new Date()) {
+      document.getElementById("hasil").textContent = "Tanggal lahir tidak boleh di masa depan.";
+      return;
+    }
+    document.getElementById("hasil").textContent = "Umur kamu sekarang: " + hitungUmur(tgl);
+  }
+  
+  document.getElementById("formUmur").addEventListener("submit", function(event) {
+    event.preventDefault();
+    tampilkanUmur();
+  });
+  
+  tampilkanUmur();
+</script>
+
+</body>
+</html></li>
+<li>Agama: Islam</li>
+<li>Kewarganegaraan: WNI</li>
+<li>Suku: Jawa</li>
+<li>Golongan darah: belum diketahui</li>
+<li>Tinggi badan: 164 cm</li>
+<li>Berat badan: 60 kg</li>
+<li>Status pernikahan: Belum Nikah</li>
+      </ul>
+    </section>
+    
+    <section id="alamat">
+  <h2>Alamat dan Kontak</h2>
+  <ul>
+<li>Alamat asal: Jalan Poros Paomako, RT 005/RW -, Kelurahan Muare, Distrik Mimika Timur, Kabupaten Mimika, Provinsi Papua Tengah, Kode Pos 99910</li>
+<li>Alamat domisili: Sama dengan alamat asal</li>
+<li>No. HP/WhatsApp: 0822-****-**48</li>    <li>Email kampus: poltek.amamaparetimika@gmail.com</li>
+    <li>Email pribadi: muhamadfarel27123@gmail.com</li>
+    <li>Instagram: RelxzStar</li>
+    <li>LinkedIn: Belum ada</li>
+    <li>GitHub: Belum ada</li>
+  </ul>
+
+<section id="keluarga">
+  <h2>Data Keluarga</h2>
+  <ul>
+    <li>Nama ayah: sugiri</li>
+    <li>Pekerjaan ayah: wirausaha</li>
+    <li>Nama ibu: muthoharoh</li>
+    <li>Pekerjaan ibu: karyawan</li>
+    <li>Anak ke: pertama dari 2 bersaudara/bersaudari</li>
+<li>Nama wali: Tidak ada (diwakili orang tua)</li>
+<li>Nomor kontak wali: -</li>
+    <li>Alamat orang tua: sama dengan alamat asal</li>
+  </ul>
+</section>
+ 
+    <section id="pendidikan">
+      <h2>riwayat pendidikan</h2>
+      
+      <table border="1">
+        <thead>
+          <tr>
+            <th>jenjang</th>
+            <th>nama sekolah</th>
+            <th>tahun</th>
+            </tr>
+        </thead>
+            <tbody>
+              <tr>
+                <td>tk</td>
+                <td>tidak menempuh</td>
+                <td>tidak menempuh</td>
+              </tr>
+           <tr>
+            <td>sd</td>
+            <td>sd yppk tilemas mware</td>
+            <td>2013-2018</td>
+          </tr>
+          <tr>
+            <td>smp</td>
+            <td>smp negeri 1</td>
+            <td>2019-2022</td>
+          </tr>
+          <tr>
+            <td>smk</td>
+            <td>smk amamapare</td>
+            <td>2023-2026</td>
+          </tr>
+          <tr>
+            <td>kuliah</td>
+            <td>politeknik amamapare</td>
+            <td>sedang menempuh</td>
+          </tr>
+            </tbody>
+      </table>
+      <ol class="timeline">
+        <li><strong>TK</strong><br>Tidak menempuh</li>
+  <li><strong>2013-2018</strong><br>Masuk SD</li>
+  <li><strong>2019-2022</strong><br>Masuk SMP</li>
+  <li><strong>2023-2026</strong><br>Masuk SMK</li>
+  <li><strong>2026-sekarang</strong><br>Masuk Perguruan Tinggi</li>
+</ol>
+<!-- Detail TK -->
+<button class="judul">Detail TK / PAUD</button>
+<div class="isi">
+  <ul>
+    <li>Nama TK/RA/PAUD: Tidak menempuh</li>
+    <li>Kota/kabupaten: -</li>
+    <li>Tahun masuk dan lulus: -</li>
+    <li>Kenangan atau kegiatan berkesan: -</li>
+  </ul>
+</div>
+      <button class="judul">Detail SD</button>
+<div class="isi">
+  <ul>
+    <li>Nama: SD YPPK Tilemas Mware</li>
+    <li>NPSN: 0083905727</li>
+    <li>Alamat: Muare</li>
+    <li>Tahun masuk dan lulus: 2013-2018</li>
+    <li>Wali kelas 6: </li>
+    <li>Prestasi/ekskul: tidak ada</li>
+    <li>Nilai rata-rata ijazah: 91</li>
+  </ul>
+</div>
+<button class="judul">Detail SMP</button>
+<div class="isi">
+  <ul>
+    <li>Nama: SMP Negeri 1</li>
+    <li>Alamat: Mapurujaya</li>
+    <li>Tahun masuk dan lulus: 2019 - 2022</li>
+    <li>Ekstrakurikuler/OSIS: tidak ikut</li>
+    <li>Prestasi: tidak ada</li>
+    <li>Pelajaran favorit: bahasa inggris</li>
+  </ul>
+</div>
+
+<button class="judul">Detail SMK</button>
+<div class="isi">
+  <ul>
+    <li>Nama dan jenis: SMK Amamapare</li>
+    <li>Jurusan: TKJ</li>
+    <li>Alamat: Muare</li>
+    <li>Tahun masuk dan lulus: 2023 - 2026</li>
+    <li>Tempat PKL: YPMAK</li>
+    <li>Organisasi dan jabatan: Tidak ikut</li>
+    <li>Prestasi: tidak ada</li>
+    <li>Judul proyek: tidak ada</li>
+  </ul>
+</div>
+
+<button class="judul">Detail Perguruan Tinggi</button>
+<div class="isi">
+  <ul>
+    <li>Nama: Politeknik Amamapare</li>
+    <li>Jurusan: TRI</li>
+    <li>Program studi: Teknologi Rekayasa Internet</li>
+    <li>Jenjang: D4 (sarjana terapan)</li>
+    <li>NIM: 265830340003</li>
+    <li>Angkatan dan semester: 2026, semester 1</li>
+    <li>Dosen pembimbing akademik: Syawal Aprian, S.Kom., M.Kom.</li>
+    <li>Status: Aktif</li>
+    <li>IPK sementara: Belum ada</li>
+    <li>Mata kuliah favorit: bahasa inggris</li>
+    <li>Rencana topik tugas akhir: belum menentukan</li>
+    <li>Target lulus: 2029-2030</li>
+  </ul>
+</div>
+      
+      
+    </section>
+    
+    
+    
+    
+    
+    </section>
+    <!-- Bagian organisasi -->
+<section id="organisasi">
+  <h2>Organisasi dan Kepanitiaan</h2>
+  <ol>
+    <li>Nama organisasi: HIMAPRO TRI</li>
+    <li>Jabatan: belum ada</li>
+    <li>Periode:  - </li>
+  </ol>
+  
+  <!-- Bagian prestasi -->
+<section id="prestasi">
+  <h2>Prestasi dan Sertifikat</h2>
+  <article>
+    <h3>Nama lomba atau sertifikasi: tidak ikut</h3>
+    <ul>
+      <li>Penyelenggara: -</li>
+      <li>Tingkat: -</li>
+      <li>Tahun: -</li>
+      <li>Peringkat: -</li>
+    </ul>
+  </article>
+</section>
+<!-- Bagian keahlian -->
+<section id="keahlian">
+  <h2>Keahlian dan Bahasa</h2>
+
+  <h3>Hard Skill</h3>
+
+<ul id="daftarKeahlian"></ul>
+
+  <h3>Soft Skill</h3>
+  <ul>
+    <li>kerja sama, disiplin</li>
+  </ul>
+
+  <h3>Bahasa</h3>
+  <ul>
+    <li>Bahasa Indonesia: fasih</li>
+    <li>Bahasa Inggris: menengah</li>
+  </ul>
+
+  <h3>Perangkat Lunak</h3>
+  <ul>
+    <li>Microsoft word</li>
+  </ul>
+</section>
+
+<!-- Bagian pengalaman -->
+<section id="pengalaman">
+  <h2>Pengalaman dan Proyek</h2>
+  <ul>
+    <li>Magang/PKL/kerja paruh waktu: PKL selama 3 bulan di YPMAK</li>
+    <li>Proyek atau karya: karya tri festival miniatur kampus dengan rankaian paralel</li>
+    <li>Kegiatan sosial/relawan: -</li>
+  </ul>
+</section>
+
+
+<!-- Bagian profil pribadi -->
+<section id="profil">
+  <h2>Profil Pribadi</h2>
+  <ul>
+    <li>Hobi dan minat: ngoding dan mencari ilmu</li>
+    <li>Motto hidup: </li>
+    <li>Cita-cita dan rencana karier: masih belum bisa saya tentukan</li>
+    <li>Kelebihan: lumayan fasih berbahasa inggris</li>
+    <li>Hal yang ingin diperbaiki: kurang percaya diri</li>
+  </ul>
+  <p>Halo, nama saya Muhammad Fahrir, biasa dipanggil Farel. Saya lulusan SMK Amamapare dan sekarang mahasiswa semester 1 jurusan Teknologi Rekayasa Internet di Politeknik Amamapare. Saat ini saya sedang belajar membuat halaman web dengan HTML, CSS, dan JavaScript. Ke depannya, saya ingin menjadi orang(terpandang) dan terus mengembangkan kemampuan saya di bidang teknologi.</p>
+</section>
+
+<!-- Form kontak -->
+<section id="hubungi">
+  <h2>Hubungi Saya</h2>
+  <form id="formKontak" novalidate>
+    <p>
+      <label for="nama">Nama:</label><br>
+      <input type="text" id="nama">
+    </p>
+    <p>
+      <label for="email">Email:</label><br>
+      <input type="email" id="email">
+    </p>
+    <p>
+      <label for="subjek">Subjek:</label><br>
+      <input type="text" id="subjek">
+    </p>
+    <p>
+      <label for="pesan">Pesan:</label><br>
+      <textarea id="pesan" rows="4"></textarea>
+    </p>
+    <button type="submit">Kirim</button>
+    <p id="infoForm"></p>
+  </form>
+  
+  
+</section>
+
+
+
+
+
+
+
+  </main>
+  
+  <footer>
+    <author>author: muhammad fahrir</author>
+  </footer>
+  
+  <button id="keAtas">Ke Atas</button>
+  <script src="script.js"></script>
+  
+</body>
+
+</html>

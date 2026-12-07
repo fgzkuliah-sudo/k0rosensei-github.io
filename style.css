@@ -1,0 +1,188 @@
+:root {
+  --warna-utama: #03a96a;
+  --warna-latar: #f4f7f6;
+  --warna-teks: #222222;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--warna-latar);
+  color: var(--warna-teks);
+}
+
+header {
+  background: var(--warna-utama);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 12px;
+  background: #222;
+}
+
+nav a {
+  display: block;
+  padding: 8px 12px;
+  color: white;
+  text-decoration: none;
+  border: 1px solid white;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: var(--warna-utama);
+}
+
+/* Kartu tiap bagian */
+section {
+  background: white;
+  margin: 16px;
+  padding: 16px;
+  border-radius: 10px;
+  border-left: 5px solid var(--warna-utama);
+}
+
+img {
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 12px;
+}
+
+/* Tabel */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #999;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background: var(--warna-utama);
+  color: white;
+}
+
+/* Form */
+input, textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid #999;
+  border-radius: 6px;
+}
+
+button {
+  padding: 10px 20px;
+  background: var(--warna-utama);
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+/* Gulir halus saat menu diklik */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Animasi muncul */
+@keyframes muncul {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+section {
+  animation: muncul 0.8s ease;
+}
+
+/* Layar HP */
+@media (max-width: 600px) {
+  nav a { font-size: 14px; }
+  th, td { font-size: 13px; padding: 5px; }
+}
+
+/* Layar desktop */
+@media (min-width: 900px) {
+  main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+/* Mode gelap (diaktifkan lewat JavaScript) */
+body.gelap {
+  --warna-latar: #111111;
+  --warna-teks: #eeeeee;
+}
+
+body.gelap section {
+  background: #222222;
+}
+
+/* Timeline pendidikan */
+.timeline {
+  list-style: none;
+  margin: 20px 0 0 8px;
+  padding: 0;
+  border-left: 3px solid var(--warna-utama);
+}
+
+.timeline li {
+  position: relative;
+  padding: 0 0 20px 20px;
+}
+
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: -9px;
+  top: 3px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: var(--warna-utama);
+}
+
+#tombolMode {
+  background: #222;
+}
+
+#keAtas {
+  display: none;
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+}
+
+.judul {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.isi {
+  display: none;
+}
+
+.isi.buka {
+  display: block;
+}
